@@ -327,6 +327,7 @@ a:active {
   padding: 4px 8px;
   text-decoration: none !important;
   color: inherit;
+  font-size: 0.70rem;
   margin-right: 6px;
   border-radius: 3px;
 }

@@ -20,14 +20,14 @@ body, p, span, div, li, a, .project-meta, .project-role, .project-year, .project
   box-sizing: border-box;
 }
 
-/* Headings with Instrument Serif */
+/* Headings with Raleway SemiBold */
 h1, h2, .project-title, .navbar a {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-weight: 400;
+  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-weight: 600;
   color: #111111;
 }
 
-/* Header Container (Top spacing matching bottom spacing) */
+/* Header Container */
 .header-container {
   width: 100%;
   margin-top: 25px;
@@ -43,8 +43,7 @@ h1, h2, .project-title, .navbar a {
   align-items: center;
   justify-content: center;
   gap: 30px;
-  margin-top: 0;
-  margin-bottom: 25px;
+  margin: 0 0 25px 0;
   max-width: 860px;
   width: 100%;
   padding: 0 15px;
@@ -82,7 +81,7 @@ h1, h2, .project-title, .navbar a {
   line-height: 1.35;
 }
 
-/* Social Icons Row (Aligned directly under text) */
+/* Social Icons Row */
 .social-icons {
   display: flex;
   gap: 6px;
@@ -129,8 +128,7 @@ a:active {
   border-top: 1px solid #e5e5e5;
   border-bottom: 1px solid #e5e5e5;
   background-color: #fafafa;
-  margin-top: 0;
-  margin-bottom: 25px;
+  margin: 0 0 25px 0;
 }
 
 .nav-content {
@@ -157,80 +155,35 @@ a:active {
   border-bottom: 2px solid #a0a4f9;
 }
 
-/* Sections */
+/* Sections & Subtext Group */
 .section {
   margin-bottom: 40px;
 }
 
 .section h2 {
-  font-size: 1.8rem;
-  border-bottom: 1px solid #e5e5e5;
-  padding-bottom: 6px;
-  margin-bottom: 18px;
-}
-/* Section Subtext Placement (Above the horizontal line, smaller & italicized) */
-.section-subtext {
-  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  font-style: italic;
-  font-size: 0.82rem;
-  color: #666666;
-  margin-top: 2px;
-  margin-bottom: 8px;
-}
-
-/* Adjust Section Heading Margin for Subtext Placement */
-/* Section Heading & Subtext Group (Horizontal line sits under the subtext) */
-.section h2 {
-  font-size: 1.8rem;
-  margin-top: 0;
-  margin-bottom: 2px;
-  border-bottom: none; /* Removed border from h2 */
+  font-size: 1.5rem;
+  margin: 0 0 2px 0;
+  border-bottom: none;
   padding-bottom: 0;
 }
 
 .section-subtext {
-  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-style: italic;
   font-size: 0.82rem;
   color: #666666;
-  margin-top: 2px;
-  margin-bottom: 18px;
+  margin: 2px 0 18px 0;
   padding-bottom: 8px;
-  border-bottom: 1px solid #e5e5e5; /* Border now sits below the subtext */
+  border-bottom: 1px solid #e5e5e5;
 }
 
-/* Sori Demo Video Modal Matching White Project Modal Style */
-.modal-content.video-modal-content {
-  position: relative;
-  max-width: 580px; /* Same max-width as project modals */
-  max-height: 75vh;  /* Same max-height as project modals */
-  width: 90%;
-  background-color: #ffffff; /* White background matching rest of projects */
-  border-radius: 12px;
-  padding: 2rem 1.8rem;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-  overflow-y: auto;
-  box-sizing: border-box;
+.key-asterisk {
+  display: inline;
+  font-style: normal;
+  font-size: 1.15em;
+  vertical-align: baseline;
 }
 
-.modal-content.video-modal-content h2 {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-size: 1.8rem;
-  margin-top: 0;
-  margin-bottom: 0.4rem;
-  color: #111111;
-  line-height: 1.25;
-}
-
-.modal-content.video-modal-content video {
-  width: 100%;
-  border-radius: 6px;
-  margin-top: 0.5rem;
-  display: block;
-  outline: none;
-}
-
-/* Research Interests Grid Layout */
+/* Research Interests Grid Layout (Home Page) */
 .research-grid {
   display: flex;
   gap: 25px;
@@ -256,85 +209,7 @@ a:active {
   border-radius: 4px;
 }
 
-/* Selected Projects Layout */
-.project-card {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 30px;
-  align-items: flex-start;
-}
-
-.project-image-placeholder {
-  width: 150px;
-  height: 110px;
-  flex-shrink: 0;
-  background-color: #f8f8f8;
-  border-radius: 4px;
-  overflow: hidden;
-  border: 1px solid #e0e0e0;
-}
-
-.project-image-placeholder img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.project-details {
-  flex-grow: 1;
-}
-
-.project-title-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 5px;
-}
-
-.project-title {
-  font-size: 1.35rem;
-  margin: 0;
-  line-height: 1.2;
-}
-
-.project-year {
-  color: #888888;
-  font-size: 0.95rem;
-  font-weight: 500;
-  white-space: nowrap;
-}
-
-.project-meta {
-  color: #888888;
-  font-size: 0.92rem;
-  margin-top: 3px;
-}
-
-.project-role {
-  color: #888888;
-  font-size: 0.92rem;
-  font-style: italic;
-  margin-bottom: 6px;
-}
-
-.project-description {
-  margin: 0;
-  font-size: 0.92rem;
-  color: #555555;
-}
-
-/* Interactive Clickable Elements & Hover Animation */
-.clickable {
-  cursor: pointer;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-.clickable:hover {
-  transform: scale(1.025);
-  opacity: 0.9;
-}
-
-/* News Section Layout */
+/* News Section Layout (Home Page) */
 .news-list {
   list-style: none;
   padding: 0;
@@ -360,6 +235,135 @@ a:active {
   color: #333333;
 }
 
+/* Selected Projects & Work Layout */
+.project-card {
+  display: block !important;
+  width: 100% !important;
+  margin-bottom: 30px;
+}
+
+.project-body-row {
+  display: grid !important;
+  grid-template-columns: 150px 1fr 60px !important;
+  column-gap: 20px;
+  align-items: stretch;
+  width: 100% !important;
+}
+
+.project-image-placeholder {
+  width: 150px;
+  height: 110px;
+  flex-shrink: 0;
+  background-color: #f8f8f8;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.project-image-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-details-side {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  min-height: 110px;
+  width: 100% !important;
+  min-width: 0;
+}
+
+.project-title {
+  font-size: 1.05rem;
+  margin: 0 0 6px 0 !important;
+  line-height: 1.15;
+  flex: 0 0 auto !important;
+}
+
+.project-title.clickable:hover {
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+.project-meta {
+  color: #888888;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  margin: 0 !important;
+  flex: 0 0 auto;
+}
+
+.project-meta sup {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: super;
+}
+
+.project-role {
+  color: #888888;
+  font-size: 0.92rem;
+  font-style: italic;
+  margin: 0 0 6px 0 !important;
+  flex: 0 0 auto !important;
+}
+
+.project-description {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #555555;
+}
+
+.project-links {
+  margin-top: auto !important;
+  margin-bottom: 0 !important;
+}
+
+.project-links a {
+  display: inline-block;
+  border: 1px solid black;
+  padding: 4px 8px;
+  text-decoration: none !important;
+  color: inherit;
+  margin-right: 6px;
+  border-radius: 3px;
+}
+
+.project-links a:hover {
+  background-color: black !important;
+  color: white !important;
+  text-decoration: none !important;
+}
+
+.project-year-col {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: flex-start;
+  text-align: right !important;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.project-year {
+  color: #888888;
+  font-size: 0.95rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Interactive Clickable Elements & Hover Animation */
+.clickable {
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.clickable:hover {
+  transform: scale(1.025);
+  opacity: 0.9;
+}
+
 /* Pop-Up Modal Styling */
 .modal {
   display: none;
@@ -373,9 +377,11 @@ a:active {
   justify-content: center;
   align-items: center;
   padding: 1rem;
+  box-sizing: border-box;
 }
 
-.modal-content.project-modal-content {
+.modal-content.project-modal-content,
+.modal-content.video-modal-content {
   position: relative;
   max-width: 580px;
   max-height: 75vh;
@@ -387,6 +393,7 @@ a:active {
   overflow-y: auto;
   color: #222222;
   text-align: left;
+  box-sizing: border-box;
 }
 
 .modal-content img {
@@ -395,11 +402,19 @@ a:active {
   display: block;
 }
 
-.project-modal-content h2 {
+.modal-content.video-modal-content video {
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+  display: block;
+  outline: none;
+}
+
+.project-modal-content h2,
+.modal-content.video-modal-content h2 {
   font-family: 'Instrument Serif', Georgia, serif;
   font-size: 1.8rem;
-  margin-top: 0;
-  margin-bottom: 0.4rem;
+  margin: 0 0 0.4rem 0;
   color: #111111;
   line-height: 1.25;
 }
@@ -420,15 +435,16 @@ a:active {
   color: #222222;
 }
 
-.modal-body p, .modal-body li {
-  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+.modal-body p,
+.modal-body li {
   font-size: 0.9rem;
   line-height: 1.55;
   color: #444444;
   margin-bottom: 0.8rem;
 }
 
-.modal-body ul, .modal-body ol {
+.modal-body ul,
+.modal-body ol {
   padding-left: 1.2rem;
   margin-bottom: 1rem;
 }
@@ -450,9 +466,10 @@ a:active {
 }
 
 .close-btn {
-  position: absolute;
-  top: 0.8rem;
-  right: 1.2rem;
+  position: absolute !important;
+  top: 0.8rem !important;
+  right: 1.2rem !important;
+  left: auto !important;
   font-size: 1.8rem;
   font-weight: bold;
   color: #666666;
@@ -464,15 +481,29 @@ a:active {
   color: #000000;
 }
 
+/* Floating White Close Button for Full-Screen Poster Modals */
+.poster-modal-content {
+  position: relative;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+
+.poster-modal-content .close-btn {
+  top: -34px !important;
+  right: 0 !important;
+  color: #ffffff !important;
+}
+
+.poster-modal-content .close-btn:hover {
+  color: #a0a4f9 !important;
+}
+
 /* Responsive Adjustments */
 @media (max-width: 650px) {
   .profile-header {
     flex-direction: column;
     text-align: center;
-  }
-
-  .container {
-    padding: 0 15px;
   }
 
   .profile-info {
@@ -502,44 +533,38 @@ a:active {
     font-size: 1.15rem;
   }
 
-  .project-card {
-    flex-direction: column;
-  }
+  .project-body-row {
+  display: grid !important;
+  grid-template-columns: 150px 1fr 115px !important;
+  column-gap: 20px;
+  align-items: stretch;
+  width: 100% !important;
 
   .project-image-placeholder {
     width: 100%;
     height: 160px;
   }
 
-  .project-title-row {
+  .project-details-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start !important;
+    min-height: 110px;
+    width: 100% !important;
+    min-width: 0;
+  }
+
+  .project-year-col {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  width: 100%;
-  margin-bottom: 2px; 
-}
+  justify-content: flex-end;
+  align-items: flex-start;
+  text-align: right;
+  white-space: nowrap;
 
   .news-list li {
     flex-direction: column;
     gap: 4px;
     margin-bottom: 16px;
   }
-
-}
-.project-links a {
-  display: inline-block;
-  border: 1px solid black; /* Thin black outline */
-  padding: 4px 8px;        /* Creates the box spacing around the text */
-  text-decoration: none;   /* Removes the default underline */
-  color: inherit;          /* Keeps your current text color */
-  margin-right: 6px;       /* Adds a little space between multiple links */
-  border-radius: 3px;      /* Optional: slightly rounds the box corners */
-  text-decoration: none !important;
 }
 
-/* Optional: Add a slight background color when hovered over */
-.project-links a:hover {
-  background-color: black !important; /* Fills the box with black */
-  color: white !important;            /* Changes the text to white */
-  text-decoration: none !important;   /* Keeps the underline hidden */
-}

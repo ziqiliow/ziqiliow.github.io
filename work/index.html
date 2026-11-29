@@ -8,11 +8,10 @@
   <!-- Favicon / Tab Icon -->
   <link rel="icon" type="image/png" href="/website_icon.png">
   
-  <!-- Google Fonts: Instrument Serif & Raleway -->
+  <!-- Google Fonts: Raleway -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Raleway:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
   <link rel="canonical" href="https://ziqiliow.com/work/">
 
@@ -75,134 +74,6 @@
     .tag-pill[data-tag="Social Computing"] { background-color: #9fdfff; color: #08344d; }
     .tag-pill[data-tag="Social Impact"] { background-color: #a4e6a1; color: #0d380e; }
 
-    /* Project Card Layout Restructuring */
-    .project-card {
-      display: flex;
-      flex-direction: column;
-      margin-bottom: 24px;
-      transition: opacity 0.3s ease, transform 0.3s ease;
-    }
-
-    .project-title-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    width: 100%;
-    margin: 0 0 3px 0;     /* small gap below the title */
-    padding: 0;
-}
-
-    .project-title-header h3 {
-      margin: 0;
-      font-family: 'Instrument Serif', serif;
-      font-size: 1.25rem;
-      font-weight: 400;
-      color: #111;
-      line-height: 1.1;
-    }
-
-    .project-year {
-      font-family: 'Raleway', sans-serif;
-      font-size: 0.95rem;
-      color: #777;
-    }
-
-    .project-body-row {
-      display: flex;
-      flex-direction: row;
-      align-items: stretch;
-      gap: 20px;
-      width: 100%;
-    }
-
-    /* Image Thumbnail Container */
-    .project-image-placeholder {
-      width: 160px;
-      height: 112px;
-      flex-shrink: 0;
-      border-radius: 6px;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-color: #f5f5f5;
-    }
-
-    .project-image-placeholder img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    /* Side details block */
-    .project-details-side {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 112px;
-      box-sizing: border-box;
-    }
-
-    .project-info-text {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .project-meta {
-      font-family: 'Raleway', sans-serif;
-      font-size: 0.95rem;
-      color: #333;
-      margin: 0;
-      line-height: 1.25;
-    }
-
-    .project-role {
-      font-family: 'Raleway', sans-serif;
-      font-size: 0.85rem;
-      font-style: italic;
-      color: #444;
-      margin: 0;
-      line-height: 1.25;
-    }
-
-    .project-links {
-      font-family: 'Raleway', sans-serif;
-      font-size: 0.85rem;
-      margin: 0;
-      line-height: 1.25;
-    }
-
-    .project-links a {
-      color: #111;
-      text-decoration: underline;
-    }
-
-    /* Tags displayed on individual Project Cards */
-    .project-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 8px;
-      margin-bottom: 0;
-    }
-
-    .card-tag {
-      font-family: 'Raleway', raleway;
-      font-size: 0.85rem;
-      padding: 3px 14px;
-      border-radius: 18px;
-      display: inline-block;
-      line-height: 1.2;
-      margin: 0;
-    }
-
-    .card-tag.tag-wellbeing { background-color: #ffb0ac; color: #3a0d0a; }
-    .card-tag.tag-accessibility { background-color: #fff59f; color: #3a3400; }
-    .card-tag.tag-hcai { background-color: #a2a4f7; color: #111347; }
-    .card-tag.tag-socialcomp { background-color: #9fdfff; color: #042438; }
-    .card-tag.tag-socialimpact { background-color: #a4e6a1; color: #072b08; }
-
     .project-card.is-hidden {
       display: none !important;
     }
@@ -236,7 +107,7 @@
       </div>
     </div>
 
-   <!-- Full Width Navigation Bar -->
+    <!-- Full Width Navigation Bar -->
     <nav class="navbar">
       <div class="nav-content">
         <a href="/">Home</a>
@@ -259,206 +130,194 @@
 
   <div class="container">
     
-    <!-- Selected Research Section -->
+    <!-- Research & Publications Section -->
     <section id="research-section" class="section">
-      <div class="section-header-group">
-        <h2>Research & Publications</h2>
-      </div>
+      <h2>Research &amp; Publications</h2>
+      <div class="section-subtext"><span class="key-asterisk">&#8727;</span> Corresponding author &nbsp;&nbsp; &dagger; Equal contribution</div>
       
-      <!-- Project 1: Audio-Haptic -->
+      <!-- 1. Scene Elements (2027) -->
       <div class="project-card" data-tags="Accessibility,Human-centered AI,Social Impact">
-        <div class="project-title-header">
-          <h3 class="project-title clickable" onclick="openModal('audioHapticModal')">Audio-haptic perception for blind and low-vision users</h3>
-          <span class="project-year">2025 - Present</span>
-        </div>
         <div class="project-body-row">
-          <div class="project-image-placeholder clickable" onclick="openModal('audioHapticModal')">
-            <img src="/audiohaptic_icon.png" alt="Audio-haptic perception icon">
+          <div class="project-image-placeholder clickable" onclick="openModal('sceneElementsModal')">
+            <img src="/audiohaptic_icon.png" alt="scene ordering icon">
           </div>
           <div class="project-details-side">
-            <div class="project-info-text">
-              <div class="project-meta">NSF-ARNI / Columbia University / CUNY</div>
-              <div class="project-role">Research Engineer</div>
-              <p class="project-links">
-                <a href="javascript:void(0)" onclick="openModal('posterImageModal')">poster</a>
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="card-tag tag-accessibility">Accessibility</span>
-              <span class="card-tag tag-hcai">Human-centered AI</span>
-              <span class="card-tag tag-socialimpact">Social Impact</span>
-            </div>
+            <h3 class="project-title clickable" onclick="openModal('sceneElementsModal')">Optimizing and evaluating spatial language in narratives through reordering scene elements</h3>
+            <div class="project-meta">Alshomary, M., <strong>Liow, Zi Qi</strong>, Gong, U., &amp; Feng, P.<br><em>In preparation for ACL 2027</em></div>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2026-Present</span>
           </div>
         </div>
       </div>
 
-      <!-- Project 2: Play, Pause, Recover -->
-      <div class="project-card" data-tags="Well-being,Human-centered AI">
-        <div class="project-title-header">
-          <h3 class="project-title clickable" onclick="openModal('pppModal')">Play, pause, recover</h3>
-          <span class="project-year">2026</span>
-        </div>
-        <div class="project-body-row">
-          <div class="project-image-placeholder clickable" onclick="openModal('pppModal')">
-            <img src="/PPP_icon.png" alt="Play, Pause, Recover icon">
-          </div>
-          <div class="project-details-side">
-            <div class="project-info-text">
-              <div class="project-meta">Columbia University</div>
-              <div class="project-role">Co-Author</div>
-              <p class="project-links">
-                <a href="https://drive.google.com/file/d/1htiqvMEo8HlAUTI6R_zsqLbRY6SJNgIN/view?usp=sharing" target="_blank" rel="noopener noreferrer">pdf</a>
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="card-tag tag-wellbeing">Well-being</span>
-              <span class="card-tag tag-hcai">Human-centered AI</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 3: Social Media -->
+      <!-- 2. Social Media (2026) -->
       <div class="project-card" data-tags="Human-centered AI,Social Computing,Social Impact">
-        <div class="project-title-header">
-          <h3 class="project-title clickable" onclick="openModal('socialMediaModal')">Improving social media for democratic discourse</h3>
-          <span class="project-year">2025 - Present</span>
-        </div>
         <div class="project-body-row">
           <div class="project-image-placeholder clickable" onclick="openModal('socialMediaModal')">
             <img src="/socialmedia_icon.png" alt="Improving social media icon">
           </div>
           <div class="project-details-side">
-            <div class="project-info-text">
-              <div class="project-meta">Columbia University</div>
-              <div class="project-role">Co-Corresponding Author</div>
-              <p class="project-links">
-                <a href="https://arxiv.org/abs/2610.10816" target="_blank" rel="noopener noreferrer">arXiv</a> <a href="https://improving-social-media.vercel.app/#home" target="_blank" rel="noopener noreferrer">website</a>
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="card-tag tag-hcai">Human-centered AI</span>
-              <span class="card-tag tag-socialcomp">Social Computing</span>
-              <span class="card-tag tag-socialimpact">Social Impact</span>
-            </div>
+            <h3 class="project-title clickable" onclick="openModal('socialMediaModal')">Improving social media for democratic discourse</h3>
+            <div class="project-meta">Cheng, F., Farzmahdi, A., Feng, P., Garzón Gupta, K., Jerde, T.<sup>&#8727;</sup>, Kriegeskorte, N.<sup>&#8727;</sup>, <strong>Liow, Zi Qi</strong><sup>&#8727;</sup>, Maruya, A., Smith, S., Stinson, P., &amp; Taylor, J.</div>
+            <p class="project-links">
+              <a href="https://arxiv.org/abs/2610.10816" target="_blank" rel="noopener noreferrer">arXiv</a> <a href="https://improving-social-media.vercel.app/#home" target="_blank" rel="noopener noreferrer">website</a>
+            </p>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2026</span>
           </div>
         </div>
       </div>
 
-      <!-- Project 4: CitizenAI -->
-      <div class="project-card" data-tags="Human-centered AI,Social Computing,Social Impact">
-        <div class="project-title-header">
-          <h3 class="project-title clickable" onclick="openModal('citizenAiModal')">CitizenAI</h3>
-          <span class="project-year">2026 - Present</span>
-        </div>
+      <!-- 3. Play, Pause, Recover (2026) -->
+      <div class="project-card" data-tags="Well-being,Human-centered AI">
         <div class="project-body-row">
-          <div class="project-image-placeholder clickable" onclick="openModal('citizenAiModal')">
-            <img src="/citizenai_icon.png" alt="CitizenAI icon">
+          <div class="project-image-placeholder clickable" onclick="openModal('pppModal')">
+            <img src="/PPP_icon.png" alt="Play, Pause, Recover icon">
           </div>
           <div class="project-details-side">
-            <div class="project-info-text">
-              <div class="project-meta">NSF / Columbia University / CS3</div>
-              <div class="project-role">Research Fellow</div>
-              <p class="project-links">
-                <a href="https://static1.squarespace.com/static/631e3a6b49aa512bf1de4b11/t/6897735380fce05566d10770/1754755923260/Press+Release+teLLMe.pdf" target="_blank" rel="noopener noreferrer">press release</a>
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="card-tag tag-hcai" >Human-centered AI</span>
-              <span class="card-tag tag-socialcomp">Social Computing</span>
-              <span class="card-tag tag-socialimpact">Social Impact</span>
-            </div>
+            <h3 class="project-title clickable" onclick="openModal('pppModal')">Play, pause, recover</h3>
+            <div class="project-meta">Casariego, A.<sup>&dagger;</sup>, Housein, E. S.<sup>&dagger;</sup>, &amp; <strong>Liow, Zi Qi</strong><sup>&dagger;</sup></div>
+            <p class="project-links">
+              <a href="https://drive.google.com/file/d/1htiqvMEo8HlAUTI6R_zsqLbRY6SJNgIN/view?usp=sharing" target="_blank" rel="noopener noreferrer">pdf</a>
+            </p>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Audio-Haptic (2025) -->
+      <div class="project-card" data-tags="Accessibility,Human-centered AI,Social Impact">
+        <div class="project-body-row">
+          <div class="project-image-placeholder clickable" onclick="openModal('audioHapticModal')">
+            <img src="/audiohaptic_poster.jpg" alt="Audio-haptic perception icon">
+          </div>
+          <div class="project-details-side">
+            <h3 class="project-title clickable" onclick="openModal('audioHapticModal')">Interactive audio-haptic perception for blind and low-vision users</h3>
+            <div class="project-meta"><strong>Liow, Zi Qi</strong>, Limpijankit, M., Alshomary, M., Burgos, E., Saxena, A., Phukan, B., Feng, P., Guzman, I., McKeown, K., Emmanouil, T. A., Kriegeskorte, N., &amp; Smith, B. A.</div>
+            <p class="project-links">
+              <a href="javascript:void(0)" onclick="openModal('posterImageModal')">poster</a>
+            </p>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2025</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Neural Encoding (2025) -->
+      <div class="project-card">
+        <div class="project-body-row">
+          <div class="project-image-placeholder clickable" onclick="openModal('neuralEncodingModal')">
+            <img src="/encoding_poster.jpg" alt="Neural encoding icon">
+          </div>
+          <div class="project-details-side">
+            <h3 class="project-title clickable" onclick="openModal('neuralEncodingModal')">Neural encoding of visual stimuli in the primate brain</h3>
+            <div class="project-meta"><strong>Liow, Zi Qi</strong>, Crevecoeur, M., Zhou, M., Teng, Y., Liu, Q., Wang, Y., Li, C., Adeli, H., &amp; Kriegeskorte, N.</div>
+            <p class="project-links">
+              <a href="javascript:void(0)" onclick="openModal('encodingPosterModal')">poster</a>
+            </p>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2025</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Tech Transfer Section -->
-    <section id="other-projects-section" class="section">
-      <div class="section-header-group">
-        <h2>Tech Transfer</h2>
-      </div>
+    <section id="tech-transfer-section" class="section">
+      <h2>Tech Transfer</h2>
+      <div class="section-subtext"></div>
 
-      <!-- Project 5: Match -->
+      <!-- Match -->
       <div class="project-card" data-tags="Well-being,Accessibility,Human-centered AI">
-        <div class="project-title-header">
-          <h3 class="project-title clickable" onclick="openModal('matchModal')">Match — GenAI for cognitive games</h3>
-          <span class="project-year">2026 - Present</span>
-        </div>
         <div class="project-body-row">
           <div class="project-image-placeholder clickable" onclick="openModal('matchModal')">
             <img src="/match.png" alt="Match: genAI for cognitive games icon">
           </div>
           <div class="project-details-side">
-            <div class="project-info-text">
-              <div class="project-meta">Columbia University</div>
-              <div class="project-role"><em>Collaborator</em></div>
-              <p class="project-links">
-                <a href="https://inventions.techventures.columbia.edu/technologies/generative-ai-platform-for--CU26416" target="_blank" rel="noopener noreferrer">tech brief</a>
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="card-tag tag-wellbeing">Well-being</span>
-              <span class="card-tag tag-accessibility">Accessibility</span>
-              <span class="card-tag tag-hcai">Human-centered AI</span>
-            </div>
+            <h3 class="project-title clickable" onclick="openModal('matchModal')">Generative AI for cognitive testing and training</h3>
+            <div class="project-meta">Columbia Visual Inference Lab</div>
+            <div class="project-role">Collaborator</div>
+            <p class="project-links">
+              <a href="https://inventions.techventures.columbia.edu/technologies/generative-ai-platform-for--CU26416" target="_blank" rel="noopener noreferrer">tech brief</a>
+            </p>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2026 - Present</span>
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- Community Engagement Section -->
+    <section id="community-engagement-section" class="section">
+      <h2>Community Engagement</h2>
+      <div class="section-subtext"></div>
+
+      <!-- CitizenAI -->
+      <div class="project-card" data-tags="Human-centered AI,Social Computing,Social Impact">
+        <div class="project-body-row">
+          <div class="project-image-placeholder clickable" onclick="openModal('citizenAiModal')">
+            <img src="/citizenai_icon.png" alt="CitizenAI icon">
+          </div>
+          <div class="project-details-side">
+            <h3 class="project-title clickable" onclick="openModal('citizenAiModal')">CitizenAI</h3>
+            <div class="project-meta">Columbia Trust Collaboratory</div>
+            <div class="project-role">Research Fellow</div>
+            <p class="project-links">
+              <a href="https://static1.squarespace.com/static/631e3a6b49aa512bf1de4b11/t/6897735380fce05566d10770/1754755923260/Press+Release+teLLMe.pdf" target="_blank" rel="noopener noreferrer">press release</a>
+            </p>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2026-Present</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- AI Pitch Competitions Section -->
-    <section id="other-projects-section" class="section">
-      <div class="section-header-group">
-        <h2>AI Pitch Competitions</h2>
-      </div>
+    <section id="competitions-section" class="section">
+      <h2>AI Pitch Competitions</h2>
+      <div class="section-subtext"></div>
 
-      <!-- Project 6: Sori -->
+      <!-- Sori -->
       <div class="project-card" data-tags="Well-being,Accessibility,Human-centered AI">
-        <div class="project-title-header">
-          <h3 class="project-title clickable" onclick="openModal('soriModal')">Sori — AI for pediatric speech therapy</h3>
-          <span class="project-year">2025</span>
-        </div>
         <div class="project-body-row">
           <div class="project-image-placeholder clickable" onclick="openModal('soriModal')">
             <img src="/sori_icon.png" alt="Sori icon">
           </div>
           <div class="project-details-side">
-            <div class="project-info-text">
-              <div class="project-meta">Columbia Business School AI Impact Competition</div>
-              <div class="project-role">Top 15% Finalist</div>
-              <p class="project-links">
-                <a href="javascript:void(0)" onclick="openModal('soriDemoModal')">demo</a>
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="card-tag tag-wellbeing">Well-being</span>
-              <span class="card-tag tag-accessibility">Accessibility</span>
-              <span class="card-tag tag-hcai">Human-centered AI</span>
-            </div>
+            <h3 class="project-title clickable" onclick="openModal('soriModal')">Sori — AI for pediatric speech therapy</h3>
+            <div class="project-meta">Columbia Business School AI Impact Competition</div>
+            <div class="project-role">Top 15% Finalist</div>
+            <p class="project-links">
+              <a href="javascript:void(0)" onclick="openModal('soriDemoModal')">demo</a>
+            </p>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2025</span>
           </div>
         </div>
       </div>
 
-      <!-- Project 7: ModU -->
+      <!-- ModU -->
       <div class="project-card" data-tags="Well-being,Accessibility,Human-centered AI">
-        <div class="project-title-header">
-          <h3 class="project-title clickable" onclick="openModal('modUModal')">ModU — AI for PTSD</h3>
-          <span class="project-year">2024</span>
-        </div>
         <div class="project-body-row">
           <div class="project-image-placeholder clickable" onclick="openModal('modUModal')">
             <img src="/modu_icon.png" alt="ModU icon">
           </div>
           <div class="project-details-side">
-            <div class="project-info-text">
-              <div class="project-meta">Global Learning Case Competition (GLCC)</div>
-              <div class="project-role">1st Place / 72 teams and 30+ countries</div>
-            </div>
-            <div class="project-tags">
-              <span class="card-tag tag-wellbeing">Well-being</span>
-              <span class="card-tag tag-accessibility">Accessibility</span>
-              <span class="card-tag tag-hcai">Human-centered AI</span>
-            </div>
+            <h3 class="project-title clickable" onclick="openModal('modUModal')">ModU — AI for PTSD</h3>
+            <div class="project-meta">Global Learning Case Competition (GLCC)</div>
+            <div class="project-role">1st Place / 72 teams and 30+ countries</div>
+          </div>
+          <div class="project-year-col">
+            <span class="project-year">2024</span>
           </div>
         </div>
       </div>
@@ -467,15 +326,23 @@
   </div>
 
   <!-- MODALS SECTION -->
-  <!-- Modal 0: Audio-Haptic Poster Image Pop-Up -->
+  <!-- Audio-Haptic Poster Image Pop-Up -->
   <div id="posterImageModal" class="modal" role="dialog" aria-modal="true" onclick="closeModal('posterImageModal')">
-    <div class="modal-content video-modal-content" onclick="event.stopPropagation()">
+    <div class="modal-content poster-modal-content" onclick="event.stopPropagation()">
       <span class="close-btn" onclick="closeModal('posterImageModal')">&times;</span>
-      <img src="/audiohaptic_poster.jpg" alt="Audio-Haptic Poster" style="width: 100%; border-radius: 6px; display: block;">
+      <img src="/audiohaptic_poster.jpg" alt="Audio-Haptic Poster">
     </div>
   </div>
 
-  <!-- Modal 0.5: Sori Demo Video Pop-Up -->
+  <!-- Neural Encoding Poster Image Pop-Up -->
+  <div id="encodingPosterModal" class="modal" role="dialog" aria-modal="true" onclick="closeModal('encodingPosterModal')">
+    <div class="modal-content poster-modal-content" onclick="event.stopPropagation()">
+      <span class="close-btn" onclick="closeModal('encodingPosterModal')">&times;</span>
+      <img src="/encoding_poster.jpg" alt="Neural Encoding Poster">
+    </div>
+  </div>
+
+  <!-- Sori Demo Video Pop-Up -->
   <div id="soriDemoModal" class="modal" role="dialog" aria-modal="true" onclick="closeModal('soriDemoModal')">
     <div class="modal-content video-modal-content" onclick="event.stopPropagation()">
       <span class="close-btn" onclick="closeModal('soriDemoModal')">&times;</span>
@@ -486,6 +353,36 @@
     </div>
   </div>
 
+  <!-- Scene Elements Detail Modal -->
+  <div id="sceneElementsModal" class="modal" role="dialog" aria-modal="true" onclick="closeModal('sceneElementsModal')">
+    <div class="modal-content project-modal-content" onclick="event.stopPropagation()">
+      <span class="close-btn" onclick="closeModal('sceneElementsModal')">&times;</span>
+      <h2>Optimizing and evaluating spatial language in narratives through reordering scene elements</h2>
+      <div class="modal-meta-bar">
+        <strong>Role:</strong> Co-author &nbsp;|&nbsp; <strong>Affiliation:</strong> NSF-ARNI / Columbia CEAL
+      </div>
+      <div class="modal-body">
+        <p>Automatic scene descriptions (alt-text) are critical for helping individuals who are blind or low vision (BLV) understand visual content such as images. However, standard image descriptions often prioritize describing individual visual elements while overlooking the spatial language needed to convey orientation and layout.</p>
+        <p>Research in cognitive science demonstrates that using structured, consistent spatial language reduces working memory load. To address this gap, this study investigates whether instructing vision-language models to describe scene elements in specific spatial orders improves the quality of BLV users’ spatial understanding and ability to construct accurate mental models of complex visual scenes.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Neural Encoding Detail Modal -->
+  <div id="neuralEncodingModal" class="modal" role="dialog" aria-modal="true" onclick="closeModal('neuralEncodingModal')">
+    <div class="modal-content project-modal-content" onclick="event.stopPropagation()">
+      <span class="close-btn" onclick="closeModal('neuralEncodingModal')">&times;</span>
+      <h2>Neural encoding of visual stimuli in the primate brain</h2>
+      <div class="modal-meta-bar">
+        <strong>Role:</strong> Researcher &nbsp;|&nbsp; <strong>Affiliation:</strong> Columbia Visual Inference Lab &nbsp;|&nbsp; <strong>Venue:</strong> Columbia University Encephalon Undergraduate Research Symposium
+      </div>
+      <div class="modal-body">
+        <p>The human visual system captures and interprets visual information to enable complex object recognition. We aim to leverage insights from biological vision to analyze how computational models work to hierarchically recognize features in their environment.</p>
+        <p>While previous studies have used fMRI data to study visual processing, this project applies a similar paradigm to single-neuron recordings in the ventral stream, offering greater temporal and spatial resolution. Using encoding models, we evaluate how different layers extract key features from input images. Our goal is to predict neural spiking activity based on these features and quantify our success by reconstructing the images from the predicted activity.</p>
+      </div>
+    </div>
+  </div>
+
   <!-- Modal 1: Audio-Haptic -->
   <div id="audioHapticModal" class="modal" role="dialog" aria-modal="true" onclick="closeModal('audioHapticModal')">
     <div class="modal-content project-modal-content" onclick="event.stopPropagation()">
@@ -493,8 +390,8 @@
       <h2>Audio-haptic perception for blind and low-vision users</h2>
       <div class="modal-meta-bar">
         <span><strong>Role:</strong> Research Engineer</span> | 
-        <span><strong>Venue:</strong> NSF-ARNI / Columbia / CUNY</span> | 
-        <span><strong>Timeline:</strong> 2025 - Present</span>
+        <span><strong>Affiliation:</strong> NSF-ARNI / Columbia / CUNY</span> | 
+        <span><strong>Venue:</strong> ARNI Site Visit</span> 
       </div>
       <div class="modal-body">
         <p>
@@ -525,8 +422,7 @@
       <h2>Play, Pause, Recover</h2>
       <div class="modal-meta-bar">
         <span><strong>Role:</strong> Co-Author</span> | 
-        <span><strong>Venue:</strong> Columbia University</span> | 
-        <span><strong>Year:</strong> 2026</span>
+        <span><strong>Affiliation:</strong> Columbia University</span>
       </div>
       <div class="modal-body">
         <h3>Overview</h3>
@@ -544,8 +440,7 @@
       <h2>Improving social media for democratic discourse</h2>
       <div class="modal-meta-bar">
         <span><strong>Role:</strong> Co-Corresponding Author</span> | 
-        <span><strong>Venue:</strong> Columbia University</span> | 
-        <span><strong>Year:</strong> 2025-Present</span>
+        <span><strong>Affiliation:</strong> Columbia Visual Inference Lab</span>
       </div>
       <div class="modal-body">
         <h3>Overview</h3>
@@ -563,8 +458,7 @@
       <h2>CitizenAI</h2>
       <div class="modal-meta-bar">
         <span><strong>Role:</strong> Research Fellow</span> | 
-        <span><strong>Venue:</strong> NSF / Columbia / CS3 / Rutgers</span> | 
-        <span><strong>Timeline:</strong> 2026 - Present</span>
+        <span><strong>Affiliation:</strong> Columbia Trust Collaboratory</span>
       </div>
       <div class="modal-body">
         <h3>Overview</h3>
@@ -587,9 +481,8 @@
       <span class="close-btn" onclick="closeModal('matchModal')">&times;</span>
       <h2>Match: genAI for cognitive games</h2>
       <div class="modal-meta-bar">
-        <span><strong>Role:</strong> <em>Collaborator</em></span> | 
-        <span><strong>Venue:</strong> Columbia University</span> | 
-        <span><strong>Year:</strong> 2026</span>
+        <span><strong>Role:</strong> Collaborator</span> | 
+        <span><strong>Affiliation:</strong> Columbia University</span> 
       </div>
       <div class="modal-body">
         <h3>Overview</h3>
@@ -606,9 +499,8 @@
       <span class="close-btn" onclick="closeModal('soriModal')">&times;</span>
       <h2>Sori — AI for pediatric speech therapy</h2>
       <div class="modal-meta-bar">
-        <span><strong>Role:</strong> Top 15% Finalist</span> | 
-        <span><strong>Venue:</strong> Columbia Business School AI Impact Competition</span> | 
-        <span><strong>Year:</strong> 2025</span>
+        <span><strong>Award:</strong> Top 15% Finalist</span> | 
+        <span><strong>Affiliation:</strong> Columbia Business School AI Impact Competition</span> 
       </div>
       <div class="modal-body">
         <h3>Overview</h3>
@@ -639,9 +531,8 @@
       <span class="close-btn" onclick="closeModal('modUModal')">&times;</span>
       <h2>ModU — AI for PTSD</h2>
       <div class="modal-meta-bar">
-        <span><strong>Role:</strong> 1st Place (72 teams, 30+ countries)</span> | 
-        <span><strong>Venue:</strong> Global Learning Case Competition (GLCC)</span> | 
-        <span><strong>Year:</strong> 2024</span>
+        <span><strong>Award:</strong> 1st Place (72 teams, 30+ countries)</span> | 
+        <span><strong>Affiliation:</strong> Global Learning Case Competition (GLCC)</span> 
       </div>
       <div class="modal-body">
         <h3>Overview</h3>
@@ -731,10 +622,8 @@
           return;
         }
 
-        const projectTagsAttr = project.getAttribute('data-tags');
-        if (!projectTagsAttr) return;
-
-        const projectTagList = projectTagsAttr.split(',');
+        const projectTagsAttr = project.getAttribute('data-tags') || '';
+        const projectTagList = projectTagsAttr.split(',').map(t => t.trim()).filter(Boolean);
         const isMatch = Array.from(activeTags).some(tag => projectTagList.includes(tag));
 
         if (isMatch) {
@@ -742,6 +631,16 @@
         } else {
           project.classList.add('is-hidden');
         }
+      });
+
+      // Automatically hide empty sections when no cards match
+      document.querySelectorAll('section.section').forEach(section => {
+        const cards = section.querySelectorAll('.project-card');
+        if (cards.length === 0) return;
+        const hasVisibleCard = Array.from(cards).some(
+          card => !card.classList.contains('is-hidden')
+        );
+        section.style.display = hasVisibleCard ? 'block' : 'none';
       });
     }
 

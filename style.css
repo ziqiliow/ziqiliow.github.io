@@ -14,20 +14,18 @@ body, p, span, div, li, a, .project-meta, .project-role, .project-year, .project
 
 /* Global Link Styles */
 a {
-  color: #0066cc;
+  color: #3845e8;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 a:hover,
 a:active {
-  color: #a0a4f9 !important;
+  color: #3845e8 !important;
   text-decoration: underline;
 }
 
-/* =========================================================
-   NEW HOMEPAGE HEADER & HERO LAYOUT
-   ========================================================= */
+/* homepage layout */
 
 .top-header {
   width: 100%;
@@ -79,7 +77,7 @@ a:active {
 
 .top-nav-links a:hover,
 .top-nav-links a.active {
-  color: #a0a4f9 !important;
+  color: #3845e8 !important;
   text-decoration: none;
 }
 
@@ -186,15 +184,13 @@ a:active {
 }
 
 .hero-bio-text a {
-  color: #2c2c2c;
-  text-decoration: underline;
-  text-decoration-color: #cccccc;
-  text-underline-offset: 3px;
+  color: #3845e8;
+  text-decoration: none;
 }
 
 .hero-bio-text a:hover {
   color: #a0a4f9 !important;
-  text-decoration-color: #a0a4f9;
+  text-decoration: underline;
 }
 
 /* Right Column: 2x3 Grid with Heading Above & Timestamp Below */
@@ -257,9 +253,7 @@ a:active {
   margin: 0;
 }
 
-/* =========================================================
-   BELOW-THE-FOLD TWO-COLUMN LAYOUT (RESEARCH INTERESTS | NEWS)
-   ========================================================= */
+/* two-column layout */
 
 .below-fold-wrapper {
   max-width: 1480px;
@@ -331,7 +325,7 @@ a:active {
 }
 
 .news-list-stacked .news-content a {
-  color: #0066cc;
+  color: #3845e8;
   text-decoration: none;
 }
 
@@ -340,9 +334,7 @@ a:active {
   text-decoration: underline;
 }
 
-/* =========================================================
-   EXISTING SUBPAGE & WORK PAGE STYLES (PRESERVED)
-   ========================================================= */
+/* subpage styles */
 
 .container {
   max-width: 860px;
@@ -469,7 +461,7 @@ h1, h2, .project-title, .navbar a {
 .navbar a:hover,
 .navbar a:active,
 .navbar a.active {
-  color: #a0a4f9 !important;
+  color: #3845e8 !important;
   border-bottom: 2px solid #a0a4f9;
 }
 
@@ -813,9 +805,7 @@ h1, h2, .project-title, .navbar a {
   color: #a0a4f9 !important;
 }
 
-/* =========================================================
-   RESPONSIVE ADJUSTMENTS (WINDOW MINIMIZE / TABLET / MOBILE)
-   ========================================================= */
+/* responsive adjustments for smaller screens */
 
 /* Medium screens / minimized desktop window */
 @media (max-width: 1080px) {
@@ -967,4 +957,55 @@ h1, h2, .project-title, .navbar a {
     gap: 4px;
     margin-bottom: 16px;
   }
+}
+
+.flourishing-item {
+  position: relative;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  z-index: 1;
+}
+
+.flourishing-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%; 
+  border-radius: 16px;
+}
+
+.flourishing-item.is-enlarged {
+  transform: scale(2);
+  z-index: 20;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+  border-radius: 16px;
+}
+
+#flourishing-pill {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  transform: translate(-50%, calc(-100% - 14px));
+
+  width: max-content;
+  max-width: 340px;
+  padding: 12px 24px;
+  border-radius: 999px;
+
+  background: rgba(232, 232, 232, 0.85);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #111;
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+#flourishing-pill.is-visible {
+  opacity: 1;
 }

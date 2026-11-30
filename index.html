@@ -70,44 +70,44 @@
         </div>
       </div>
 
-      <!-- Right Column: 2x3 Grid ("my recent sources of flourishing") -->
+      <!-- "My recent sources of flourishing" -->
       <aside class="flourishing-col" aria-label="My recent sources of flourishing">
-        <p class="flourishing-heading">my recent sources of <em>flourishing</em>🌟!!</p>
+  <p class="flourishing-heading">my recent sources of <em>flourishing</em>🌟!!</p>
 
-        <div class="flourishing-grid">
-          <!-- Row 1, Col 1 -->
-          <div class="flourishing-item">
-            <img src="f1.png" alt="f1">
-          </div>
+  <div class="flourishing-grid">
+    <!-- Row 1, Col 1 -->
+    <div class="flourishing-item" data-caption="Touched grass in Cold Springs!!">
+      <img src="f1.png" alt="f1">
+    </div>
 
-          <!-- Row 1, Col 2 -->
-          <div class="flourishing-item">
-            <img src="f2.png" alt="f2">
-          </div>
+    <!-- Row 1, Col 2 -->
+    <div class="flourishing-item" data-caption="Malaysian food to remind me of home 🏠">
+      <img src="f2.png" alt="f2">
+    </div>
 
-          <!-- Row 1, Col 3 -->
-          <div class="flourishing-item">
-            <img src="f3.png" alt="f3">
-          </div>
+    <!-- Row 1, Col 3 -->
+    <div class="flourishing-item" data-caption="Got a print of Roy Lichtenstein's<br>“Ohhh...Alright...” at the Whitney museum">
+      <img src="f3.png" alt="f3">
+    </div>
 
-          <!-- Row 2, Col 1 -->
-          <div class="flourishing-item">
-            <img src="f4.png" alt="f4">
-          </div>
+    <!-- Row 2, Col 1 -->
+    <div class="flourishing-item" data-caption="Resurrected my ballet skills for<br>an editorial photoshoot project">
+      <img src="f4.png" alt="f4">
+    </div>
 
-          <!-- Row 2, Col 2 -->
-          <div class="flourishing-item">
-            <img src="f5.png" alt="f5">
-          </div>
+    <!-- Row 2, Col 2 -->
+    <div class="flourishing-item" data-caption="I'm a frequent movie-goer! Shown here is<br>Wildwood, a claymation that took 16 years<br>to produce">
+      <img src="f5.png" alt="f5">
+    </div>
 
-          <!-- Row 2, Col 3 -->
-          <div class="flourishing-item">
-            <img src="f6.png" alt="f6">
-          </div>
-        </div>
+    <!-- Row 2, Col 3 -->
+    <div class="flourishing-item" data-caption="CEAL🦭lab at Cornell's<br>Accessibility Summit!">
+      <img src="f6.png" alt="f6">
+    </div>
+  </div>
 
-        <p class="last-updated">last updated nov. 30, 2026</p>
-      </aside>
+  <p class="last-updated">last updated nov. 30, 2026</p>
+</aside>
 
     </div>
   </main>
@@ -191,5 +191,44 @@
     </div>
   </div>
 
-</body>
-</html>
+<!-- Hover caption pill -->
+<div id="flourishing-pill"></div>
+
+<script>
+  const pill = document.getElementById('flourishing-pill');
+  const items = document.querySelectorAll('.flourishing-item');
+
+  items.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      if (!item.classList.contains('is-enlarged')) {
+        pill.innerHTML = item.getAttribute('data-caption');
+        pill.classList.add('is-visible');
+      }
+    });
+
+    item.addEventListener('mousemove', (e) => {
+      pill.style.left = `${e.clientX}px`;
+      pill.style.top = `${e.clientY}px`;
+    });
+
+    item.addEventListener('mouseleave', () => {
+      pill.classList.remove('is-visible');
+    });
+
+    item.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const wasEnlarged = item.classList.contains('is-enlarged');
+
+      items.forEach(other => other.classList.remove('is-enlarged'));
+
+      if (!wasEnlarged) {
+        item.classList.add('is-enlarged');
+        pill.classList.remove('is-visible');
+      }
+    });
+  });
+
+  document.addEventListener('click', () => {
+    items.forEach(item => item.classList.remove('is-enlarged'));
+  });
+</script>

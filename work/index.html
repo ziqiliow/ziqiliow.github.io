@@ -20,7 +20,7 @@
     .filter-bar-container {
       width: 100%;
       max-width: 860px;
-      margin: 20px auto 15px auto;
+      margin: 6px auto 15px auto;
       padding: 0 15px;
       display: flex;
       flex-wrap: wrap;
@@ -77,56 +77,29 @@
     .project-card.is-hidden {
       display: none !important;
     }
+    .container {
+      margin-top: 12px;
+    }
   </style>
 </head>
 <body>
 
-  <!-- Header & Navigation Bar -->
-  <header class="header-container">
-    <div class="profile-header">
-      <div class="profile-photo">
-        <img src="/profile.jpg" alt="Zi Qi Liow">
-      </div>
-      <div class="profile-info">
-        <h1>Zi Qi Liow</h1>
-        <p class="contact-info">
-          <a href="mailto:ziqiliow789@gmail.com">ziqiliow789@gmail.com</a> | 
-          <a href="mailto:zl3557@columbia.edu">zl3557@columbia.edu</a><br>
-          New York, NY
-        </p>
-        <div class="social-icons">
-          <!-- LinkedIn Image Link -->
-          <a href="https://www.linkedin.com/in/ziqiliow/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <img src="/linkedin_logo.png" alt="LinkedIn" class="header-social-img">
-          </a>
-          <!-- CV Image Link -->
-          <a href="/cv" target="_blank" rel="noopener noreferrer">
-            <img src="/cv_logo.png" alt="CV" class="header-social-img">
-          </a>
-        </div>
-      </div>
+  <!-- Top Navigation Header -->
+  <header class="top-header">
+    <div class="top-nav-inner">
+      <!-- Venn Diagram Logo -->
+      <a href="/" class="logo-link" aria-label="Zi Qi Liow Home">
+        <img src="/website_icon.png" alt="Zi Qi Liow Logo" class="site-logo">
+      </a>
+
+      <nav class="top-nav-links">
+        <a href="/">about</a>
+        <a href="/work/" class="active">work</a>
+        <a href="https://medium.com/@ziqiliow" target="_blank" rel="noopener noreferrer">writing</a>
+        <a href="/cv" target="_blank" rel="noopener noreferrer">cv</a>
+      </nav>
     </div>
-
-    <!-- Full Width Navigation Bar -->
-    <nav class="navbar">
-      <div class="nav-content">
-        <a href="/">Home</a>
-        <a href="/work/" class="active">Work</a>
-        <a href="https://medium.com/@ziqiliow" target="_blank" rel="noopener noreferrer">Writing</a>
-      </div>
-    </nav>
   </header>
-
-  <!-- Tag Filter Bar -->
-  <div class="filter-bar-container">
-    <span class="filter-label">Filter:</span>
-    <button class="tag-pill active" data-tag="all" onclick="toggleTag('all')">All</button>
-    <button class="tag-pill" data-tag="Well-being" onclick="toggleTag('Well-being')">Well-being</button>
-    <button class="tag-pill" data-tag="Accessibility" onclick="toggleTag('Accessibility')">Accessibility</button>
-    <button class="tag-pill" data-tag="Human-centered AI" onclick="toggleTag('Human-centered AI')">Human-centered AI</button>
-    <button class="tag-pill" data-tag="Social Computing" onclick="toggleTag('Social Computing')">Social Computing</button>
-    <button class="tag-pill" data-tag="Social Impact" onclick="toggleTag('Social Impact')">Social Impact</button>
-  </div>
 
   <div class="container">
     

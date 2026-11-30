@@ -12,22 +12,356 @@ body, p, span, div, li, a, .project-meta, .project-role, .project-year, .project
   font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-/* Main Container Layout */
+/* Global Link Styles */
+a {
+  color: #0066cc;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover,
+a:active {
+  color: #a0a4f9 !important;
+  text-decoration: underline;
+}
+
+/* =========================================================
+   NEW HOMEPAGE HEADER & HERO LAYOUT
+   ========================================================= */
+
+.top-header {
+  width: 100%;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.top-nav-inner {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 10px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none !important;
+}
+
+.site-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.logo-link:hover .site-logo {
+  transform: scale(1.05);
+}
+
+.top-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.top-nav-links a {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #222222;
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+
+.top-nav-links a:hover,
+.top-nav-links a.active {
+  color: #a0a4f9 !important;
+  text-decoration: none;
+}
+
+/* Main Homepage Hero Wrapper */
+.home-main {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 56px 48px 34px;
+  box-sizing: border-box;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(320px, 1fr);
+  gap: 56px;
+  align-items: start;
+}
+
+/* Headline in Instrument Serif */
+.hero-headline {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.35rem, 3.35vw, 3.55rem);
+  line-height: 1.04;
+  color: #111111;
+  margin: 0 0 26px 0;
+  letter-spacing: -0.01em;
+}
+
+.hero-headline em {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+}
+
+/* Portrait + Bio Side-by-Side Row */
+.hero-bio-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.hero-portrait-col {
+  width: 245px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portrait-frame {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 345px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 14px;
+  display: block;
+}
+
+.portrait-links {
+  margin-top: 7px;
+  font-size: 1.02rem;
+  color: #222222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.portrait-links a {
+  color: #222222;
+  text-decoration: none;
+}
+
+.portrait-links a:hover {
+  color: #a0a4f9 !important;
+  text-decoration: underline;
+}
+
+.dot-sep {
+  color: #666666;
+}
+
+.hero-bio-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-bio-text p {
+  margin: 0 0 20px 0;
+  font-size: 1.02rem;
+  line-height: 1.62;
+  color: #2c2c2c;
+}
+
+.hero-bio-text p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-bio-text a {
+  color: #2c2c2c;
+  text-decoration: underline;
+  text-decoration-color: #cccccc;
+  text-underline-offset: 3px;
+}
+
+.hero-bio-text a:hover {
+  color: #a0a4f9 !important;
+  text-decoration-color: #a0a4f9;
+}
+
+/* Right Column: 2x3 Grid with Heading Above & Timestamp Below */
+.flourishing-col {
+  padding-top: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.flourishing-heading {
+  margin: 0 0 16px 0;
+  font-size: 0.98rem;
+  font-weight: 400;
+  color: #222222;
+  text-align: center;
+}
+
+.flourishing-grid {
+  width: 100%;
+  max-width: 380px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.flourishing-item {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #f4f6f8;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.flourishing-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.flourishing-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.last-updated {
+  margin: 16px 0 0 0;
+  font-size: 0.8rem;
+  color: #888888;
+  text-align: center;
+}
+
+/* Full-Page Width Horizontal Divider */
+.full-page-divider {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #e5e5e5;
+  margin: 0;
+}
+
+/* =========================================================
+   BELOW-THE-FOLD TWO-COLUMN LAYOUT (RESEARCH INTERESTS | NEWS)
+   ========================================================= */
+
+.below-fold-wrapper {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 44px 48px 80px;
+  box-sizing: border-box;
+}
+
+.below-fold-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 84px;
+  align-items: start;
+}
+
+.below-fold-col h2 {
+  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111111;
+  margin: 0 0 18px 0;
+}
+
+.research-col p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #2c2c2c;
+}
+
+.research-graphic-centered {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.research-graphic-centered img {
+  width: 245px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Stacked News List (Date on Top, Text Below) */
+.news-list-stacked {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.news-list-stacked li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.news-list-stacked .news-date {
+  width: auto;
+  font-size: 0.92rem;
+  color: #888888;
+  font-weight: 500;
+}
+
+.news-list-stacked .news-content {
+  color: #2c2c2c;
+}
+
+.news-list-stacked .news-content a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.news-list-stacked .news-content a:hover {
+  color: #a0a4f9 !important;
+  text-decoration: underline;
+}
+
+/* =========================================================
+   EXISTING SUBPAGE & WORK PAGE STYLES (PRESERVED)
+   ========================================================= */
+
 .container {
   max-width: 860px;
-  margin: 25px auto;
+  margin: 10px auto;
   padding: 0 15px;
   box-sizing: border-box;
 }
 
-/* Headings with Raleway SemiBold */
 h1, h2, .project-title, .navbar a {
   font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-weight: 600;
   color: #111111;
 }
 
-/* Header Container */
+.home-page h1.hero-headline {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+}
+
 .header-container {
   width: 100%;
   margin-top: 25px;
@@ -36,7 +370,6 @@ h1, h2, .project-title, .navbar a {
   align-items: center;
 }
 
-/* Side-by-Side Profile Header */
 .profile-header {
   display: flex;
   flex-direction: row;
@@ -81,7 +414,6 @@ h1, h2, .project-title, .navbar a {
   line-height: 1.35;
 }
 
-/* Social Icons Row */
 .social-icons {
   display: flex;
   gap: 6px;
@@ -109,20 +441,6 @@ h1, h2, .project-title, .navbar a {
   display: block;
 }
 
-/* Global Link Styles */
-a {
-  color: #0066cc;
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-a:hover,
-a:active {
-  color: #a0a4f9 !important;
-  text-decoration: underline;
-}
-
-/* Full-Width Navigation Bar */
 .navbar {
   width: 100%;
   border-top: 1px solid #e5e5e5;
@@ -155,14 +473,13 @@ a:active {
   border-bottom: 2px solid #a0a4f9;
 }
 
-/* Sections & Subtext Group */
 .section {
   margin-bottom: 40px;
 }
 
 .section h2 {
   font-size: 1.5rem;
-  margin: 0 0 2px 0;
+  margin: 0 0 2px 0; 
   border-bottom: none;
   padding-bottom: 0;
 }
@@ -171,8 +488,8 @@ a:active {
   font-style: italic;
   font-size: 0.82rem;
   color: #666666;
-  margin: 2px 0 18px 0;
-  padding-bottom: 8px;
+  margin: 0 0 18px 0;
+  padding-bottom: 6px; 
   border-bottom: 1px solid #e5e5e5;
 }
 
@@ -183,7 +500,6 @@ a:active {
   vertical-align: baseline;
 }
 
-/* Research Interests Grid Layout (Home Page) */
 .research-grid {
   display: flex;
   gap: 25px;
@@ -209,7 +525,6 @@ a:active {
   border-radius: 4px;
 }
 
-/* News Section Layout (Home Page) */
 .news-list {
   list-style: none;
   padding: 0;
@@ -354,7 +669,6 @@ a:active {
   white-space: nowrap;
 }
 
-/* Interactive Clickable Elements & Hover Animation */
 .clickable {
   cursor: pointer;
   transition: transform 0.2s ease, opacity 0.2s ease;
@@ -482,7 +796,6 @@ a:active {
   color: #000000;
 }
 
-/* Floating White Close Button for Full-Screen Poster Modals */
 .poster-modal-content {
   position: relative;
   background: transparent;
@@ -500,8 +813,94 @@ a:active {
   color: #a0a4f9 !important;
 }
 
-/* Responsive Adjustments */
+/* =========================================================
+   RESPONSIVE ADJUSTMENTS (WINDOW MINIMIZE / TABLET / MOBILE)
+   ========================================================= */
+
+/* Medium screens / minimized desktop window */
+@media (max-width: 1080px) {
+  .desktop-break {
+    display: none;
+  }
+
+  .top-nav-inner {
+    padding: 10px 28px;
+  }
+
+  .home-main {
+    padding: 40px 28px 32px;
+  }
+
+  .below-fold-wrapper {
+    padding: 36px 28px 64px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .below-fold-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .flourishing-col {
+    padding-top: 28px;
+    border-top: 1px solid #eeeeee;
+  }
+
+  .flourishing-grid {
+    max-width: 400px;
+  }
+}
+
+/* Mobile / narrow screens */
 @media (max-width: 650px) {
+  .top-nav-inner {
+    padding: 10px 20px;
+  }
+
+  .top-nav-links {
+    gap: 20px;
+  }
+
+  .top-nav-links a {
+    font-size: 1.1rem;
+  }
+
+  .home-main {
+    padding: 30px 20px 28px;
+  }
+
+  .below-fold-wrapper {
+    padding: 32px 20px 56px;
+  }
+
+  .hero-headline {
+    font-size: 2.05rem;
+    margin-bottom: 22px;
+  }
+
+  .hero-bio-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .hero-portrait-col {
+    width: 195px;
+  }
+
+  .portrait-frame img {
+    height: 270px;
+  }
+
+  .flourishing-grid {
+    max-width: 310px;
+    gap: 12px;
+  }
+
   .profile-header {
     flex-direction: column;
     text-align: center;
@@ -535,11 +934,11 @@ a:active {
   }
 
   .project-body-row {
-  display: grid !important;
-  grid-template-columns: 150px 1fr 115px !important;
-  column-gap: 20px;
-  align-items: stretch;
-  width: 100% !important;
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    row-gap: 12px;
+    width: 100% !important;
+  }
 
   .project-image-placeholder {
     width: 100%;
@@ -556,11 +955,12 @@ a:active {
   }
 
   .project-year-col {
-  display: flex;
-  justify-content: flex-end;
-  align-items: flex-start;
-  text-align: right;
-  white-space: nowrap;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    white-space: nowrap;
+  }
 
   .news-list li {
     flex-direction: column;
@@ -568,4 +968,3 @@ a:active {
     margin-bottom: 16px;
   }
 }
-
